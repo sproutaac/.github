@@ -76,7 +76,7 @@ Every change must pass these before it ships:
 
 Test coverage is minimal right now — the project is pre-launch and moving fast. We'd especially love help adding tests for:
 
-- Grid behaviour and cell rendering (critical: motor planning stability must never regress)
+- Grid behavior and cell rendering (critical: motor planning stability must never regress)
 - `AppDatabase` query methods in `models/database.dart`
 - TTS service edge cases (empty sentence bar, rapid taps)
 

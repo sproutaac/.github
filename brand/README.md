@@ -33,7 +33,7 @@ On dark or green backgrounds, give the mark a soft mint glow (see the social tem
 
 Each image has an HTML source in `social/templates/`. To change one, edit the HTML and re-render it at the listed size with a headless browser (Chromium/Playwright screenshot of the page). The templates load Lora and DM Sans from Google Fonts.
 
-## Colours
+## Colors
 
 These match the website's CSS tokens.
 

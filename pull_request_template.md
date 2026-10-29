@@ -16,7 +16,7 @@ Every PR must pass these before it ships. Check each one or explain why it doesn
 
 ## Clinical review needed?
 
-<!-- Does this change affect vocabulary, symbol placement, Fitzgerald Key colours, or board structure? If yes, tag an SLP reviewer before merging. -->
+<!-- Does this change affect vocabulary, symbol placement, Fitzgerald Key colors, or board structure? If yes, tag an SLP reviewer before merging. -->
 
 - [ ] Yes — tagged @<!-- SLP reviewer -->
 - [ ] No

@@ -6,7 +6,7 @@ labels: clinical
 
 ## What is the concern?
 
-<!-- Describe the specific issue — e.g. "The word 'want' is in the wrong Fitzgerald Key colour" or "The starter board for age 2–4 is missing a core vocabulary word". Be as specific as possible. -->
+<!-- Describe the specific issue — e.g. "The word 'want' is in the wrong Fitzgerald Key color" or "The starter board for age 2–4 is missing a core vocabulary word". Be as specific as possible. -->
 
 ## What should it be instead?
 
